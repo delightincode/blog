@@ -229,7 +229,7 @@ function AdminPage() {
       }
 
       const commit = await commitResponse.json();
-      setStatus(`Synced ${articleData.items?.length ?? 0} entries. GitHub commit: ${commit.commit?.sha?.slice(0, 7) || "created"}.`);
+      setStatus(`Synced ${articleData.items?.length ?? 0} entries. GitHub commit: ${commit.commit?.sha?.slice(0, 10) || "created"}.`);
     } catch (syncError) {
       setStatus(syncError.message);
     } finally {
@@ -279,23 +279,19 @@ function App() {
     const match = window.location.hash.match(/^#article\/(.+)$/);
     return match ? match[1] : null;
   });
-  const [showAbout, setShowAbout] = useState(() => window.location.pathname === "/about");
-  const [showAdmin, setShowAdmin] = useState(() => window.location.pathname === "/admin");
+  const [showAbout, setShowAbout] = useState(() => window.location.hash === "#about");
+  const [showAdmin, setShowAdmin] = useState(() => window.location.hash === "#admin");
 
   useEffect(() => {
     function updateRoute() {
       const match = window.location.hash.match(/^#article\/(.+)$/);
       setSelectedArticleId(match ? match[1] : null);
-      setShowAbout(window.location.pathname === "/about");
-      setShowAdmin(window.location.pathname === "/admin");
+      setShowAbout(window.location.hash === "#about");
+      setShowAdmin(window.location.hash === "#admin");
     }
 
-    window.addEventListener("popstate", updateRoute);
     window.addEventListener("hashchange", updateRoute);
-    return () => {
-      window.removeEventListener("popstate", updateRoute);
-      window.removeEventListener("hashchange", updateRoute);
-    };
+    return () => window.removeEventListener("hashchange", updateRoute);
   }, []);
 
   useEffect(() => {
@@ -336,14 +332,14 @@ function App() {
   return (
     <div className="shell">
       <header className="site-header">
-        <a className="brand" href="/" aria-label="The Free Writers home">
+        <a className="brand" href="#articles" aria-label="The Free Writers home">
           <span className="brand-mark">FW</span>
           <span>the free writers</span>
         </a>
         <nav className="main-nav" aria-label="Main navigation">
-          <a className={!showAbout && !showAdmin ? "active" : ""} href="/">Articles</a>
-          <a className={showAbout ? "active" : ""} href="/about">About</a>
-          <a className={showAdmin ? "active" : ""} href="/admin">Admin</a>
+          <a className={!showAbout && !showAdmin ? "active" : ""} href="#articles">Articles</a>
+          <a className={showAbout ? "active" : ""} href="#about">About</a>
+          <a className={showAdmin ? "active" : ""} href="#admin">Admin</a>
         </nav>
       </header>
 
@@ -381,6 +377,7 @@ function App() {
                     GitHub <span>↗</span>
                   </a>
                 </div>
+                <a className="text-link" href="#about">More about me <span>↗</span></a>
               </section>
             ) : (
             <>
@@ -471,7 +468,7 @@ function App() {
               <p>
                 Frontend / Software Engineer based in Ho Chi Minh City, Vietnam.
               </p>
-              <a className="text-link" href="/about">More about me <span>↗</span></a>
+              <a className="text-link" href="#about">More about me <span>↗</span></a>
             </section>
           </aside>
         </section>
