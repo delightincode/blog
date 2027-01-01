@@ -810,6 +810,125 @@ footer div {
   gap: 28px;
 }
 
+.admin-page {
+  min-height: 520px;
+  padding: 64px 0;
+}
+
+.admin-page h1 {
+  margin: 18px 0 16px;
+  font-size: clamp(42px, 6vw, 72px);
+}
+
+.admin-intro {
+  max-width: 620px;
+  margin: 0 0 28px;
+  color: var(--muted);
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.admin-button {
+  min-height: 44px;
+  border: 1px solid var(--ink);
+  border-radius: 0;
+  padding: 0 18px;
+  color: var(--paper);
+  background: var(--ink);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.admin-button:hover:not(:disabled) {
+  color: var(--ink);
+  background: var(--accent-soft);
+}
+
+.admin-button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.admin-status {
+  min-height: 24px;
+  margin-top: 18px;
+  color: var(--muted);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 12px;
+}
+
+.admin-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.admin-lock-button {
+  border: 0;
+  border-bottom: 1px solid var(--ink);
+  padding: 4px 0;
+  color: var(--muted);
+  background: transparent;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.admin-lock {
+  max-width: 520px;
+}
+
+.admin-lock form,
+.admin-form {
+  display: grid;
+  gap: 16px;
+}
+
+.admin-lock label,
+.admin-form label {
+  display: grid;
+  gap: 8px;
+  color: var(--muted);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+}
+
+.admin-lock input,
+.admin-form input {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  padding: 0 12px;
+  color: var(--ink);
+  background: var(--paper);
+  font: 14px "Inter", sans-serif;
+}
+
+.admin-form {
+  max-width: 680px;
+}
+
+.admin-form fieldset {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  border: 1px solid var(--line);
+  padding: 18px;
+}
+
+.admin-form fieldset legend {
+  padding: 0 8px;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.admin-form fieldset label:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+
 @media (max-width: 900px) {
   .hero {
     grid-template-columns: 1fr;

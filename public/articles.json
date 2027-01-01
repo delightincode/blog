@@ -1,0 +1,3977 @@
+{
+  "sys": {
+    "type": "Array"
+  },
+  "total": 8,
+  "skip": 0,
+  "limit": 100,
+  "items": [
+    {
+      "metadata": {
+        "tags": [],
+        "concepts": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "rsxdzhv8mlja"
+          }
+        },
+        "id": "4UEwilVpnUt55qbAYxazI5",
+        "type": "Entry",
+        "createdAt": "2027-01-01T08:51:35.075Z",
+        "updatedAt": "2027-01-01T08:51:35.075Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 26,
+        "revision": 1,
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "freeWriting"
+          }
+        },
+        "locale": "en-US"
+      },
+      "fields": {
+        "title": "Todo list for beginning of 2027",
+        "content": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "unordered-list",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Website",
+                          "marks": [],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Load json file instead of calling contentful API directly",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Build admin page to sync data from contenful to JSON file",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Create about page and show it into sidebar",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Draw",
+                          "marks": [],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "1 paper with this course https://www.youtube.com/watch?v=L4VnbxQBQhk&t=217s",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Learn Tech",
+                          "marks": [],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "SRE skill ",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "metadata": {
+        "tags": [
+          {
+            "sys": {
+              "type": "Link",
+              "linkType": "Tag",
+              "id": "freewrite"
+            }
+          }
+        ],
+        "concepts": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "rsxdzhv8mlja"
+          }
+        },
+        "id": "2i76zaiynuMhc41uPsFa3h",
+        "type": "Entry",
+        "createdAt": "2027-01-01T08:30:47.126Z",
+        "updatedAt": "2027-01-01T08:44:51.500Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 96,
+        "revision": 6,
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "freeWriting"
+          }
+        },
+        "locale": "en-US"
+      },
+      "fields": {
+        "title": "Năm mới 2027",
+        "content": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Hôm nay 01/01/2027",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Không như mọi năm, năm nay lần đầu tiên sau gần 14 năm trong nghề ( tôi đi làm từ năm 2013 ) , tôi đối mặt với làn sóng layoff trong ngành lớn như thế này.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Cũng chẳng buồn, chẳng vui, chỉ bất ngờ là nhiều.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Không phải từ năm nay, hay với lí do AI, mà tôi đã bắt đầu thích những việc làm mang tính con người từ những năm trước.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Tôi thích vẽ, vẽ sketch, vẽ wireframe, gì cũng được, miễn là đơn giản : ))",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Vì mục đích là để sáng tạo, để đầu óc mình thư giãn, chứ không phải vì nghệ thuật.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Năm nay tôi lại bắt đầu thích viết, thích thơ. ",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Do vậy tôi đã viết tay nhiều hơn, viết chậm lại, nắn nón, và còn hi vọng sẽ viết được thơ.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Tất cả là do cái duyên với thiền sư Ryokan, ông viết hay quá, chỉ là thơ thôi mà đẹp quá, cũng cám ơn những người dịch thơ, đã dùng từ ngữ của mình để tiếp nối cái duyên mà Ryokan đã gieo.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Và để mình không bị cuốn theo những gì sẽ xuất hiện trên mạng, những đề xuất từ các thuật toán như video, bài viết... nên chắc là.. tiếp theo, tôi sẽ note lại một số thứ nho nhỏ sẽ làm trong những ngày đầu năm.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "metadata": {
+        "tags": [],
+        "concepts": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "rsxdzhv8mlja"
+          }
+        },
+        "id": "5NUFTrd8XUWgplE9q9w3r7",
+        "type": "Entry",
+        "createdAt": "2026-12-07T16:08:43.346Z",
+        "updatedAt": "2026-12-07T16:08:43.346Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 12,
+        "revision": 1,
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "freeWriting"
+          }
+        },
+        "locale": "en-US"
+      },
+      "fields": {
+        "title": "Tiếp tục lộ trình cày tiếng anh ",
+        "content": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Lần này thì không còn shadowing hay accent gì nữa.\nChỉ cần nghe và đọc hiểu.\nĐây là lộ trình sau 30 phút tâm sự với Gemini:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "heading-1",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Kế hoạch tự học TOEIC (Nghe - Đọc) & Nghe hiểu Technical trong 1 tháng",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "heading-2",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Mục tiêu cốt lõi",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "unordered-list",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "TOEIC Listening & Reading:",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        },
+                        {
+                          "nodeType": "text",
+                          "value": " Làm quen áp lực thời gian và cấu trúc đề thi thật (không đọc/nghe lại nhiều lần).",
+                          "marks": [],
+                          "data": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Technical Discussion:",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        },
+                        {
+                          "nodeType": "text",
+                          "value": " Nghe hiểu trọn vẹn nội dung thảo luận kỹ thuật (giọng Mỹ, Anh, Úc) mà không bị \"trôi\" mạch tập trung.",
+                          "marks": [],
+                          "data": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Giao tiếp kỹ thuật:",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        },
+                        {
+                          "nodeType": "text",
+                          "value": " Không cần ép accent; tập trung vào ",
+                          "marks": [],
+                          "data": {}
+                        },
+                        {
+                          "nodeType": "text",
+                          "value": "phát âm rõ âm cuối từ khóa kỹ thuật",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        },
+                        {
+                          "nodeType": "text",
+                          "value": ", nhấn đúng trọng âm và diễn đạt ngắn gọn, mạch lạc.",
+                          "marks": [],
+                          "data": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Khắc phục 2 điểm nghẽn cá nhân:",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "ordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Trượt 5–10 giây đầu tiên (Cold Start):",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " Não chưa kịp nắm chủ đề trước khi người nói xả thông tin.",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Tự đoán bù thông tin:",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " Khi nghe/đọc lướt hụt động từ chính, não tự điền bằng kinh nghiệm sẵn có dẫn đến hiểu sai yêu cầu.",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "nodeType": "heading-2",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "1. Bộ nguồn tự luyện TOEIC Listening & Reading (Có Audio + Đáp án)",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Để không bị ngợp trong tháng đầu tiên, chỉ tập trung vào các nguồn sát đề thi thật nhất:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "unordered-list",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Study4 (Nền tảng luyện đề online):",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Link:",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " https://study4.com ",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "(vào mục ",
+                                  "marks": [
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "Đề thi online",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    },
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " -> lọc ",
+                                  "marks": [
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "TOEIC",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    },
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": ")",
+                                  "marks": [
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Cách dùng:",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " Có sẵn các bộ đề sát đề thi thật như ",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "ETS 2024, ETS 2023, Economy, Hacker",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": ". Chọn chế độ ",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "luyện từng Part lẻ",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " (ví dụ làm riêng Part 3, Part 4 hoặc Part 7 trong 15–20 phút) thay vì ngồi làm trọn bộ 2 tiếng. Có chấm điểm tự động và transcript để đối chiếu.",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Bộ đề ETS TOEIC chính thống (ETS 2023 / ETS 2024):",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Giọng đọc chuẩn 4 nước (",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "Mỹ, Anh, Úc, Canada",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "), tốc độ và cấu trúc bẫy giống 99% bài thi thật. Nên ưu tiên làm bộ này trước các sách luyện mẹo bên ngoài.",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Exam English (Mini-test nhanh trên trình duyệt):",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Link:",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " https://www.examenglish.com/TOEIC/",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Cách dùng:",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " Dùng khi muốn làm bài kiểm tra ngắn 10 phút cho từng kỹ năng Listening hoặc Reading.",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "nodeType": "heading-2",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "2. Bộ nguồn tự luyện Nghe Technical (Giọng Mỹ – Anh – Úc, có sẵn Transcript)",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Tất cả các nguồn dưới đây đều là hội thoại kỹ thuật tự nhiên (không đọc kịch bản) và có sẵn ",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "bản chép lời (transcript)",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": " để tự đối chiếu khi bị hụt ý:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "unordered-list",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Nguồn 1: Thảo luận Kiến trúc & Hệ thống (Giọng Mỹ / Anh / Úc)",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "The Pragmatic Engineer Podcast:",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " https://newsletter.pragmaticengineer.com/podcast",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Kênh YouTube (có hình + phụ đề):",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " https://www.youtube.com/@PragmaticEngineer",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Cách tự học:",
+                                  "marks": [
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " Nghe liền 15 phút không nhìn chữ -> bấm dừng và tự tóm tắt 1 câu -> mở phần ",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "Transcript",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " ngay bên dưới bài podcast để soát lại những đoạn bị trôi hoặc nghe nhầm động từ.",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Nguồn 2: Hội thoại 2–3 người tung hứng tự nhiên (Chống nghe nền)",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "The Changelog Podcast:",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " https://changelog.com/podcast",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Cách tự học:",
+                                  "marks": [
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " Hội thoại nhiều người có ngắt lời và đổi hướng tự nhiên, giúp ép não duy trì sự tập trung. Bấm nút ",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "Transcript",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " trên từng tập để tự kiểm tra.",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Nguồn 3: Phỏng vấn Kỹ thuật thực tế (Giọng Mỹ & Anh)",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Exponent (YouTube):",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " https://www.youtube.com/@tryexponent",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Interviewing.io (YouTube):",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " https://www.youtube.com/@interviewingio",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Cách tự học:",
+                                  "marks": [
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " Bật phụ đề tiếng Anh (CC) chỉ khi cần đối chiếu sau khi đã nghe xong 1 lượt. Chú ý cách interviewer đặt câu hỏi dài và cách ứng viên xác nhận lại đề bài.",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Nguồn 4: Tech Talk hội nghị quốc tế (Đa dạng giọng Anh - UK & Mỹ)",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "GOTO Conferences (YouTube):",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " https://www.youtube.com/@GOTO- ",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "(tìm từ khóa ",
+                                  "marks": [
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "\"GOTO London\"",
+                                  "marks": [
+                                    {
+                                      "type": "code"
+                                    },
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " bên trong kênh để lọc diễn giả giọng Anh)",
+                                  "marks": [
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": ".",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "nodeType": "heading-2",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "3. Quy trình tự học hàng ngày (35–45 phút/ngày)",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "blockquote",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "paragraph",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "text",
+                      "value": "Quy tắc vàng:",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ],
+                      "data": {}
+                    },
+                    {
+                      "nodeType": "text",
+                      "value": " Tuyệt đối ",
+                      "marks": [],
+                      "data": {}
+                    },
+                    {
+                      "nodeType": "text",
+                      "value": "không bật tiếng Anh làm nhạc nền",
+                      "marks": [
+                        {
+                          "type": "bold"
+                        }
+                      ],
+                      "data": {}
+                    },
+                    {
+                      "nodeType": "text",
+                      "value": " khi đang code, đọc tài liệu hay làm việc khác. Nếu bận, có thể rút gọn xuống 20–25 phút nhưng vẫn giữ 100% sự tập trung.",
+                      "marks": [],
+                      "data": {}
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "nodeType": "ordered-list",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Bước 1: Luyện TOEIC (15–20 phút trên Study4)",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Chọn 1 bài test lẻ (ví dụ: 1–2 đoạn Part 3/4 hoặc 2 đoạn Part 7 của bộ ",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "ETS 2024",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": ").",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Làm xong, mở transcript/giải thích và tự kiểm tra: ",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "\"Câu này sai do từ vựng, hay do mình tự đoán bừa?\"",
+                                  "marks": [
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": ".",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Bước 2: Luyện nghe Technical tập trung (15–20 phút)",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Khởi động 5 giây:",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " Nhìn tiêu đề tập podcast/video và tự chốt chủ đề trong đầu trước khi bấm Play (chống trượt 10 giây đầu).",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Nghe liền mạch 15 phút, ghi nhanh ra giấy ",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "3 cặp từ khóa [Chủ thể -> Hành động chính]",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": ".",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Mở Transcript kiểm tra lại đúng những đoạn mình bị hụt.",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Bước 3: Phản xạ nói rõ ý (5 phút – tùy chọn)",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        }
+                      ]
+                    },
+                    {
+                      "nodeType": "unordered-list",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Tự nói thành tiếng 2–3 câu tóm tắt lại nội dung vừa nghe.",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "nodeType": "list-item",
+                          "data": {},
+                          "content": [
+                            {
+                              "nodeType": "paragraph",
+                              "data": {},
+                              "content": [
+                                {
+                                  "nodeType": "text",
+                                  "value": "Chỉ cần tập trung ",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "đọc rõ phụ âm cuối",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": " (",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "cache, request, response, deploy, scale, latency",
+                                  "marks": [
+                                    {
+                                      "type": "italic"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": ") và ",
+                                  "marks": [],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": "ngắt nghỉ gọn giữa các cụm ý",
+                                  "marks": [
+                                    {
+                                      "type": "bold"
+                                    }
+                                  ],
+                                  "data": {}
+                                },
+                                {
+                                  "nodeType": "text",
+                                  "value": ", không cần bắt chước accent.",
+                                  "marks": [],
+                                  "data": {}
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "nodeType": "heading-2",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "4. Lộ trình theo dõi trong 4 tuần đầu tiên",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "unordered-list",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Tuần 1 – Làm quen nhịp & Khóa 10 giây đầu:",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        },
+                        {
+                          "nodeType": "text",
+                          "value": " Làm quen giao diện luyện từng Part trên Study4; luôn chốt chủ đề trước khi bấm nghe podcast/video kỹ thuật.",
+                          "marks": [],
+                          "data": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Tuần 2 – Bám sát động từ chính, giảm đoán mò:",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        },
+                        {
+                          "nodeType": "text",
+                          "value": " Ghi lại các cặp ",
+                          "marks": [],
+                          "data": {}
+                        },
+                        {
+                          "nodeType": "text",
+                          "value": "[Ai -> Làm gì]",
+                          "marks": [
+                            {
+                              "type": "code"
+                            }
+                          ],
+                          "data": {}
+                        },
+                        {
+                          "nodeType": "text",
+                          "value": " khi nghe; rà soát lỗi sai trong đề TOEIC để nhận diện bẫy suy diễn.",
+                          "marks": [],
+                          "data": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Tuần 3 – Kéo dài sức bền lên 20 phút liền mạch:",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        },
+                        {
+                          "nodeType": "text",
+                          "value": " Nghe liên tục 15–20 phút không bấm dừng giữa chừng; bấm giờ khi làm đọc hiểu TOEIC Part 7 để quen áp lực thời gian.",
+                          "marks": [],
+                          "data": {}
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "list-item",
+                  "data": {},
+                  "content": [
+                    {
+                      "nodeType": "paragraph",
+                      "data": {},
+                      "content": [
+                        {
+                          "nodeType": "text",
+                          "value": "Tuần 4 – Đánh giá & Điều chỉnh:",
+                          "marks": [
+                            {
+                              "type": "bold"
+                            }
+                          ],
+                          "data": {}
+                        },
+                        {
+                          "nodeType": "text",
+                          "value": " Làm 1 bài mini-test tổng hợp cả Listening và Reading trên Study4 để đo tiến độ và lên kế hoạch cho tháng tiếp theo.",
+                          "marks": [],
+                          "data": {}
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "metadata": {
+        "tags": [],
+        "concepts": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "rsxdzhv8mlja"
+          }
+        },
+        "id": "5Fe5XyZakXylX11qBeNB6J",
+        "type": "Entry",
+        "createdAt": "2026-11-05T08:48:16.644Z",
+        "updatedAt": "2026-11-05T08:50:06.775Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 12,
+        "revision": 2,
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "freeWriting"
+          }
+        },
+        "locale": "en-US"
+      },
+      "fields": {
+        "title": "Hansan (Hàn Sơn) poem in facebook",
+        "content": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "I found this post in ",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "hyperlink",
+                  "data": {
+                    "uri": "https://www.facebook.com/dang.than.5/posts/th%C6%A1-%C4%91%E1%BB%89nh-cao-ti%E1%BB%81n-logic-ti%E1%BB%81n-logic-h%C3%A0n-s%C6%A1n-thi-nh%C3%A2n-c%E1%BB%A7a-ng%C3%B4n-ng%E1%BB%AF-ch%C6%B0a-b%E1%BB%8B-kh%C3%A1i-ni/10236901920782440/"
+                  },
+                  "content": [
+                    {
+                      "nodeType": "text",
+                      "value": "facebook",
+                      "marks": [],
+                      "data": {}
+                    }
+                  ]
+                },
+                {
+                  "nodeType": "text",
+                  "value": ":",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Write here to put it in my kindle.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "TIỀN LOGIC HÀN SƠN: THI NHÂN CỦA NGÔN NGỮ CHƯA BỊ KHÁI NIỆM HÓA (MỘT KIẾP TRƯỚC CỦA BÙI GIÁNG)",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "-- “我心似秋月 | Ngã tâm tự thu nguyệt | Tâm ta tựa trăng thu” (Hàn Sơn)",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "1. Thi nhân kỳ dị của núi Thiên Thai",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Nói đến thơ Tàu chớ vội nghĩ Lý Bạch, Khuất Nguyên là vĩ đại nhất, chẳng qua tiêu chí “bầy đàn”. Đỉnh phải là Hàn Sơn (寒山), còn gọi là Hàn Sơn Tử (寒山子), bạn chưa nghe tên ư? Bởi vì đây là một trong những thi nhân huyền bí và khó xác định nhất của văn học Trung Hoa. Tên thật, năm sinh và năm mất của ông đều không rõ. Ông người Trường An đời Đường, xuất thân nhà quan, nhiều lần thi không đỗ, bị ép xuất gia, sau 30 tuổi ẩn cư ở núi Thiên Thai tại Chiết Đông, thường lang thang giữa rừng núi, hang đá và chùa chiền, kết giao với hai dị nhân là Thập Đắc và Phong Can, sống khoảng trăm tuổi. Hàn Sơn không lập học thuyết, không trường phái, chỉ để lại hàng trăm bài thơ khắc trên đá, thân cây và vách núi, rồi bỏ đi. Ông chỉ sống, và thơ ông cũng chỉ sống. Đọc Hàn Sơn thấy mọi sự ở đó đều tự nhiên đến mức kỳ dị, và kỳ dị đến mức tự nhiên. Thơ ông hòa quyện Đạo gia, Thiền tông, hài hước, siêu thoát và trực giác nguyên sơ, khiến ông trở thành một trong những thi sỹ có ảnh hưởng sâu rộng nhất của văn học Đông Á.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Nghiêm Chấn Phi (嚴振非) trong Hàn Sơn tử thân thế khảo (寒山子身世考) dựa vào một số lượng lớn sử liệu trong Bắc sử (北史), Tuỳ thư (隋書) và thơ Hàn Sơn, chỉ ra rằng ông chính là Dương Ôn (楊溫), con của một hậu duệ hoàng thất nhà Tùy là Dương Toản (楊瓚), do nội bộ hoàng thất đố kỵ và xui khiến ông chịu ảnh hưởng của Phật giáo nên vào chốn cửa thiền, ẩn tại Hàn Nham. Đó là một thi nhân đời Đường đã có một giai đoạn bị người đời bỏ qua. Tuy nhiên, từ thế kỷ XX, thơ của ông ngày càng được người đời tiếp thụ và lưu truyền khoảng hơn 300 bài. Trên mạng Việt Nam có dịch 64 bài của ông.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "2. Tiền logic – Ngôn ngữ trước khái niệm, hệ thống và lý luận",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Trước khi con người kịp chia thế giới thành đúng-sai, cao-thấp, thiện-ác hay hữu-vô, họ đã nhìn thấy chim bay, nước chảy, lá rụng và trăng lên. Khi ấy, lời nói chưa mang nhiệm vụ phân loại hay phán xét. Nó chỉ là tiếng bật ra từ sự gặp gỡ trực tiếp giữa sinh linh và vạn vật.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Đứa trẻ thấy con bướm liền reo lên trầm trồ. Người nguyên thủy nhìn sấm chớp rồi sửng sốt. Người đang yêu bỗng lặng đi trước một cành hoa. Những khoảnh khắc ấy không cần chứng cứ, suy diễn hay định nghĩa. Chúng xảy ra trước mọi học thuyết. Bởi vậy, thi ca nguyên nhiên thường không nhằm giải quyết câu hỏi nào. Nó giống tiếng chim trong rừng hơn là bài giảng. Hàn Sơn bước vào chính miền ấy nơi sự vật chưa bị giam trong tên gọi, và đời sống vẫn còn nguyên mùi gió núi.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "3. Con đường Hàn Sơn: Rời xã hội để trở về thế giới nguyên sơ",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Điều khiến Hàn Sơn khác với nhiều thi nhân đương thời không phải chỉ tài làm thơ mà là lựa chọn sống. Trong khi phần lớn kẻ sỹ đời Đường dốc sức cho khoa cử, quan trường và danh vị, ông lại quay lưng với tất cả để đi vào núi Thiên Thai. Đó không phải một cuộc trốn chạy, mà là một sự đổi hướng tận gốc từ thế giới nhân tạo sang thế giới tự nhiên. Có khá nhiều bài của Hàn Sơn phản ánh trực tiếp việc từ bỏ con đường công danh để đi vào núi. Trong số đó, bài nổi tiếng nhất có lẽ là:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "可笑寒山道而無車馬蹤聯溪難記曲疊嶂不知重",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Khả tiếu Hàn Sơn đạo,Nhi vô xa mã tung.Liên khê nan ký khúc,Điệp chướng bất tri trùng...",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Dịch ý:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Con đường Hàn Sơn thật buồn cười,Không một dấu xe ngựa.Suối quanh co khó nhớ lối,Núi chồng lớp chẳng biết bao tầng...",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Đây không chỉ là tả địa hình. “Xa mã” (xe ngựa) thời Đường còn tượng trưng cho quan lại,  kẻ sỹ, người đi thi, người cầu danh. Cho nên: “Vô xa mã tung” (không dấu xe ngựa) gần như là một tuyên ngôn sống. Nơi ấy không thuộc về công danh, không thuộc về triều đình, không thuộc về mạng lưới quyền lực.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Một bài khác còn trực tiếp hơn:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "人問寒山道寒山路不通夏天冰未釋日出霧朦朧",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Nhân vấn Hàn Sơn đạo,Hàn Sơn lộ bất thông.Hạ thiên băng vị thích,Nhật xuất vụ mông lung…",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Dịch:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Người hỏi đường lên Hàn Sơn,Đường Hàn Sơn chẳng thông.Ngày hè băng chưa tan,Mặt trời lên cao mà mây mù vẫn mờ mịt…",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Đây là bài thơ rất nổi tiếng. Người hỏi tưởng là hỏi địa lý, nhưng Hàn Sơn trả lời về một lối sống. Đường ấy không phải con đường dẫn tới khoa bảng, sự nghiệp, địa vị. Nó là một hướng tồn tại khác. Cho nên “Hàn Sơn lộ bất thông” không phải vì núi hiểm trở, mà vì người còn mang tâm cầu danh lợi nặng nề thì không thể đi vào được.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Tuy nhiên, tôi thích nhất câu thơ này:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "我家本住在寒山石巖棲息離煩緣",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Ngã gia bản trụ tại Hàn Sơn,Thạch nham tê tức ly phiền duyên.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Dịch:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Nhà ta vốn ở Hàn Sơn,Nương vách đá mà xa lìa mọi ràng buộc.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Ở đây không hề có tâm trạng thất chí hay oán đời. Không có hoài tài bất ngộ, bất mãn triều đình, than thân trách phận. Chỉ có “thạch nham tê tức” (sống nơi vách đá) và “ly phiền duyên” (rời khỏi các dây rợ rối ren của nhân thế). Đó chính là Hàn Sơn của “tiền logic”: không chống lại xã hội, không cải tạo xã hội, không tranh luận với xã hội, mà đơn giản bước sang một thế giới khác.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Trong thơ Hàn Sơn thường xuất hiện những hình ảnh rất bình dị: một tảng đá làm giường ngủ, khe suối làm tiếng nhạc, mây trắng làm bạn đồng hành. Ông từng viết rằng dưới chân núi không có năm tháng, trong hang đá chẳng cần lịch ngày. Cách sống ấy cho thấy ông muốn thoát khỏi mạng lưới quy ước mà xã hội dựng nên để trở về nhịp vận hành tự nhiên của đất trời.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Người đời đo thành công bằng chức tước, Hàn Sơn lại đếm thời gian bằng mùa lá rụng. Người đời tranh luận đạo lý, ông ngồi nhìn chim bay qua vực. Người đời bận tâm tên tuổi lưu truyền, ông để thơ trên đá rồi mặc gió mưa mang đi đâu thì mang. Chính vì vậy, thế giới trong thơ ông hầu như không có những xung đột quyền lực, những tham vọng hay các “dự án” cải tạo nhân sinh. Thay vào đó là đá, thông, khỉ, hươu, suối, trăng, mây.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Nhưng cần hiểu rằng Hàn Sơn không trở về thiên nhiên theo nghĩa lãng mạn. Ông không ca ngợi phong cảnh như một khách du ngoạn. Ông sống giữa núi rừng đến mức ranh giới giữa con người và cảnh vật dần tan biến. Khi viết “Ngã tâm tự thu nguyệt”, ông không còn đứng ngoài để ngắm trăng nữa. Tâm và trăng đã soi chiếu lẫn nhau.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Con đường Hàn Sơn vì thế không phải đi từ nơi đô hội lên núi. Đó là hành trình đi từ lớp vỏ văn minh trở về trạng thái hồn nhiên ban đầu, nơi đời sống chưa bị phủ kín bởi tham vọng, tri thức và những chiếc lồng của ngôn từ.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "4. Thơ không giải thích mà khai mở cảm nghiệm trực tiếp",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Một giáo sư giảng nước là hợp chất H₂O. Một triết gia bảo nước là bản thể lưu động. Một nhà thần học nói nước tượng trưng cho ân sủng. Tất cả đều có thể đúng. Nhưng chẳng ai trong số họ làm được việc đơn giản nhất: khiến ta ướt. Thơ Hàn Sơn lại thường làm đúng việc đó.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Ông hiếm khi chứng minh điều gì. Không cố thuyết phục ai. Không dựng hệ thống tư tưởng rồi kéo độc giả vào. Ông chỉ đặt một cảnh tượng trước mặt người đọc rồi bỏ đi mất dạng như một lão sơn nhân khả nghi.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "吾心似秋月碧潭清皎潔",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Ngã tâm tự thu nguyệt,Bích đàm thanh kiểu khiết.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Tâm ta tựa trăng thu,Như nước đầm biếc trong sáng sạch.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Ông không bảo tâm là gì, không diễn giảng bản tính thanh tịnh, không mở lớp dạy Thiền. Chỉ ném xuống một vầng trăng thu và một đầm nước biếc. Nếu người đọc thực sự nhìn thấy, mọi lời giải thích đều trở nên thừa thãi.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Hay trong câu “Nhân vấn Hàn Sơn đạo / Hàn Sơn lộ bất thông” thì người đời hỏi đường mà Hàn Sơn không chỉ đường. Không đưa bản đồ; không viết sách self-help. Câu trả lời giống một tiếng cười hơn là một luận chứng. Muốn biết đường, hãy tự bước. Muốn biết núi, hãy leo lên. Muốn biết suối lạnh, hãy bước xuống nước.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Đó là khác biệt giữa kinh nghiệm và tri thức. Tri thức giống xem bản đồ; kinh nghiệm là lạc giữa rừng. Tri thức giống nghe người ta kể về trăng; kinh nghiệm là ngẩng đầu lên trong đêm.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Vì vậy thơ Hàn Sơn thường tạo cảm giác kỳ lạ. Đọc xong tưởng như chẳng học được điều gì. Không có kết luận; không có học thuyết; không có chân lý ready-made mang về. Nhưng rồi sau, một đám mây, một tiếng chim hay một vệt nắng bỗng nhiên hiện ra khác hẳn. Đó chính là lúc bài thơ bắt đầu “hoạt động”.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Thi ca kiểu ấy không truyền đạt thông tin mà thay đổi cách hiện hữu của người đọc. Nó không giải thích thế giới mà khiến thế giới bỗng nhiên mở ra. Và trong khoảnh khắc ấy, ta không còn đứng ngoài nhìn cuộc đời nữa, mà đang ở giữa đó, hít thở cùng nó, và cười cùng nó như chính lão Hàn Sơn năm xưa.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "5. Thiền, Đạo và sự tự nhiên vô vi trong thơ Hàn Sơn",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Nếu thơ Hölderlin là tiếng gọi của Hữu thể giữa trời Âu, thì thơ Hàn Sơn lại là tiếng cười của Đạo vang lên từ vách đá. Điều đặc biệt là Hàn Sơn không giảng Thiền, không thuyết Đạo, không lập hệ thống tư tưởng. Ông sống chúng. Thơ ông không phải triết học được viết thành thơ; nó là một đời sống đã tiêu hóa triết học đến mức chẳng còn gì để chứng minh nữa.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Trong thơ Hàn Sơn, Đạo không ở đâu xa. Nó nằm trong việc hái quả rừng khi đói, đắp áo cỏ khi lạnh, nghe vượn hú trong đêm, nhìn mây trắng trôi qua khe núi. Ông đã viết “Ngã gia bản trụ tại Hàn Sơn / Thạch nham tê tức ly phiền duyên” để không chỉ đưa ra địa chỉ cư trú mà “Hàn Sơn” ấy đồng thời là một trạng thái tâm thức. Rời khỏi phiền duyên không phải chạy trốn thế giới mà thôi không còn bị thế giới lôi kéo. Tinh thần ấy rất gần với Lão Tử. Nước chảy thì chảy. Mây bay thì bay. Hoa nở thì nở. Không cần thêm ý nghĩa. Không cần thêm mục đích. Không cần thêm “dự án phát triển bản thân”.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Một bài thơ khác của Hàn Sơn có câu:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "泯時萬象無痕跡舒處周流遍大千",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Mẫn thời vạn tượng vô ngân tích,Thư xứ chu lưu biến đại thiên.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Khi lặng, muôn tượng không dấu vết;Khi mở lòng, chu lưu khắp đại thiên.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Đây gần như là Thiền được viết bằng hình ảnh. Tâm không nắm giữ thì vạn vật trở về bản lai diện mục. Không cưỡng ép. Không kiểm soát. Không chiếm hữu.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Người hiện đại luôn hỏi: phải làm gì? đạt được gì? trở thành ai? Hàn Sơn trả lời bằng một nụ cười. Con chim không cố thành chim. Dòng suối không cố thành suối. Núi không cố thành núi. Chỉ con người là cố thành đủ thứ.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Bởi vậy, cái “vô vi” trong thơ Hàn Sơn không phải lười biếng hay buông xuôi. Đó là sự hòa điệu tuyệt đối với tự nhiên của Tồn Tại. Khi ấy, Thiền không còn là phương pháp, Đạo không còn là học thuyết, mà trở thành hơi thở rất bình thường của một con người đang ngồi trên núi nhìn mây trôi.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "6. Hàn Sơn như một đối cực của tư duy khái niệm",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Nếu tư duy khái niệm là nghệ thuật đóng khung thế giới, thì Hàn Sơn gần như dành cả đời để đập vỡ những chiếc khung ấy.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Con người “văn minh” rất thích dán nhãn. Đây là đúng, kia là sai. Đây là thánh, kia là phàm. Đây là thành công, kia là thất bại. Mỗi định nghĩa giống một hàng rào. Càng nhiều hàng rào, người ta càng tưởng mình hiểu rõ cuộc đời. Nhưng cũng chính lúc ấy, cuộc đời bắt đầu chết ngạt dưới lớp biển hiệu.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Hàn Sơn đi theo hướng ngược lại. Người đời hỏi đường, ông đáp: “Nhân vấn Hàn Sơn đạo / Hàn Sơn lộ bất thông.” Đó gần như là một cú chơi “sập nguồn” bộ máy phân loại. Người hỏi muốn một chỉ dẫn rõ ràng mà Hàn Sơn trao lại một khung cảnh mù sương. Người đời muốn chân lý được đóng chai, ông trả về nguồn nước.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Điều này giải thích vì sao thơ ông đầy những sự vật không chịu đứng yên trong phạm vi khái niệm. Chim hót giữa hư không, suối chảy qua ngàn năm mà chẳng hề mang theo một học thuyết nào. Thế giới trong thơ Hàn Sơn như là một sinh thể đang thở.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Ngay cả khi sử dụng ngôn ngữ Thiền học, ông cũng thường dùng nó như thuốc nổ để phá hủy chính hệ thống Thiền học:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "菩提即煩惱盡令無有餘",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Bồ đề tức phiền não,Tận linh vô hữu dư.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Có thể dịch:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Chứng ngộ chính phiền não,Quét sạch chẳng còn gì.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Kinh hoàng! Một câu đủ làm sập hàng loạt bức tường phân biệt. Người đời thường nghĩ: Phiền não ≠ Bồ đề, Mê ≠ Ngộ, Phàm ≠ Thánh. Nhưng Hàn Sơn đột ngột đạp đổ toàn bộ nhị nguyên ấy: Bồ đề tức phiền não. Nhưng cái hay của Hàn Sơn là ông không dừng ở nghịch lý triết học.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Câu sau còn dữ hơn: “Tận linh vô hữu dư” (quét sạch chẳng còn dư gì). Nghĩa là ngay cả cái ý niệm “Bồ đề tức phiền não” cũng phải bỏ luôn. Không giữ phiền não. Không giữ giác ngộ. Không giữ chân lý. Không giữ Thiền. Không giữ Phật. Rốt cuộc chỉ còn cái gì đó rỗng rang, tự nhiên, vô sự. Sau khi đập đổ ranh giới giữa mê và ngộ, ông còn tiếp tục quét sạch cả ý niệm về sự đập đổ ấy nữa.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Theo tiêu chí “tiền logic” mà ta đang bàn, tôi thấy câu này đứng ở một vị trí rất thú vị. Về mặt ngôn từ, nó đã là hậu logic, vì dùng khái niệm Phật học (Bồ đề, phiền não). Nhưng về đích đến, nó lại muốn phá nát toàn bộ hệ thống khái niệm ấy để trở về trạng thái vô niệm.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Bởi vậy, Hàn Sơn không chống lại tư tưởng bằng một tư tưởng khác. Ông không bảo người đọc phải tin điều gì. Ông chỉ kéo họ ra khỏi chiếc lồng chữ nghĩa để đứng trước núi, trước mây, trước trăng, trước chính mình. Và ở đó, mọi định nghĩa bỗng trở nên quá chật cho sự bao la của hiện hữu.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "7. Vai trò của ngôn ngữ chưa bị khái niệm hóa & thơ đỉnh cao như sự trở về với nguồn suối nguyên sơ của Tồn Tại",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Con người hiện đại sống giữa một rừng chữ. Chúng ta đặt tên, đo đạc, giải thích mọi thứ. Cái cây thành “đối tượng sinh học”, dòng sông thành “nguồn tài nguyên nước”, tình yêu thành “cơ chế tiết hormone”. Ngay cả nỗi buồn đôi khi cũng bị nhốt vào vài thuật ngữ tâm lý học. Càng “hiểu” nhiều, chúng ta càng có nguy cơ không còn “nhìn thấy”.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Ngôn ngữ chưa bị khái niệm hóa làm công việc ngược lại. Nó không phủ thêm lớp sơn lên hiện thực mà cạo bớt những lớp sơn đã có. Nó không cho ta thêm kiến thức mà trả lại khả năng kinh ngạc.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Khi Hàn Sơn viết “Ngã tâm tự thu nguyệt” ông không định nghĩa tâm thức. Ông trao lại cho người đọc một vầng trăng. Khi ông viết “Nhân vấn Hàn Sơn đạo / Hàn Sơn lộ bất thông” ông không trao lời giải mà trao một khoảng mờ. Chính khoảng mờ ấy buộc người đọc phải tự bước đi. Đó cũng là lý do những bài thơ lớn nhất thường không phải những bài thơ nhiều tư tưởng nhất. Chúng là những bài thơ khiến thế giới đột nhiên sống lại.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Thi ca đỉnh cao thường bắt đầu từ nơi ấy. Không phải nơi ngôn ngữ phô diễn sức mạnh mà nơi ngôn ngữ tự nguyện trở nên trong suốt. Không phải nơi thi sỹ nói thật nhiều mà nơi thi sỹ đủ im lặng để cho vạn vật nói.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Và cuối cùng, với tinh thần phạc nhiên mà nói, thơ lớn không hẳn là một cuộc chinh phục ngôn từ mà là một cuộc buông ngôn từ. Đi qua chữ để trở lại với “điều có trước chữ”. Đi qua tư tưởng để trở lại với điều có trước tư tưởng. Đi qua mọi tiếng nói để trở lại tiếng suối đầu nguồn của hiện hữu. Nơi ấy, Hàn Sơn vẫn đang ngồi trên núi, và vầng trăng thu vẫn chưa hề già đi.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "[14-16/6/2026]",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "metadata": {
+        "tags": [
+          {
+            "sys": {
+              "type": "Link",
+              "linkType": "Tag",
+              "id": "youtube"
+            }
+          }
+        ],
+        "concepts": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "rsxdzhv8mlja"
+          }
+        },
+        "id": "HKOXk6lDbAeiQ1Osko0PK",
+        "type": "Entry",
+        "createdAt": "2026-11-05T04:01:32.856Z",
+        "updatedAt": "2026-11-05T07:55:04.973Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 30,
+        "revision": 7,
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "freeWriting"
+          }
+        },
+        "locale": "en-US"
+      },
+      "fields": {
+        "title": "Video by OBS Studio setup - Screens record & Camera",
+        "content": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Okay, let use OBS",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nI forgot to use microphone : )",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nInteresting, my first time :)\n\nLooks goods",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "https://www.youtube.com/watch?v=pow-v6I0mp4",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Remember to checkout the preview before recording. Let make sure you see the camera in front of the windows screen.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "And setup audio also : ((\n\nI will show you the result in next video.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "And the result is:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "https://www.youtube.com/watch?v=W9rNEICba-E",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\n",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "metadata": {
+        "tags": [],
+        "concepts": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "rsxdzhv8mlja"
+          }
+        },
+        "id": "3xABrigE8DjiyNtwdhOLD4",
+        "type": "Entry",
+        "createdAt": "2026-11-04T14:25:50.683Z",
+        "updatedAt": "2026-11-05T07:06:16.848Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 48,
+        "revision": 8,
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "freeWriting"
+          }
+        },
+        "locale": "en-US"
+      },
+      "fields": {
+        "title": "Record first video",
+        "content": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "I start to record my first video.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "And upload it to my ytb channel.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Then I leverage the scripts in video is used as content in this post.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "let check out:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/B_EcAjXa83U?si=IssW7-cQDTuEA9NW\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe>",
+                  "marks": [
+                    {
+                      "type": "code"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nRecently, I build my blog\nhttps://thefreewriters.com/#articles",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nCool , ha : )))",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nSo, I decide to create a youtube channel also",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nHere is it:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\n",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "https://www.youtube.com/channel/UCBsMqy1314BCZq4SDK6uhew",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\n\n",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "Why?",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\n",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "=> I want to write some my memory, that's it. And when I see it in the future, I will feel happy.",
+                  "marks": [
+                    {
+                      "type": "code"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\n\n",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "Website?",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\n",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "=> yes, AI built it. But the words is mine, I will show you",
+                  "marks": [
+                    {
+                      "type": "code"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nSee? English is not good, very short, that's human :)))\n\n",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "How to build it?",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\n",
+                  "marks": [],
+                  "data": {}
+                },
+                {
+                  "nodeType": "text",
+                  "value": "App: react + AI + call API in contentful.com",
+                  "marks": [
+                    {
+                      "type": "code"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nDeploy & Host: Cloudflare Workers & Page",
+                  "marks": [
+                    {
+                      "type": "code"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nContent CMS: contentful",
+                  "marks": [
+                    {
+                      "type": "code"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nDomain: PA Vietnam",
+                  "marks": [
+                    {
+                      "type": "code"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nFlow: Write app => Push to GitHub => connect Cloudflare - Workers & Pages => add custom domain ",
+                  "marks": [
+                    {
+                      "type": "code"
+                    }
+                  ],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\n=> Result: https://thefreewriters.com",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nMaybe next video, I will record this process.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\n\nNO, next video I decide to setup camera, I will show you my keyboard, it's beautiful, and I will record how I upload my first video to youtube.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\n\nBye,",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\n\nWait..",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "\nI forgot, this is the service that I use to write content, so my app have no server, no database, just call live API everytimes the page loads.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "metadata": {
+        "tags": [],
+        "concepts": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "rsxdzhv8mlja"
+          }
+        },
+        "id": "2ElxTAY8JIjJckvhuPQpiN",
+        "type": "Entry",
+        "createdAt": "2026-11-04T07:38:19.267Z",
+        "updatedAt": "2026-11-04T07:38:19.267Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 11,
+        "revision": 1,
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "freeWriting"
+          }
+        },
+        "locale": "en-US"
+      },
+      "fields": {
+        "title": "I bought a new domain ",
+        "content": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "I just researched some name and bought thefreewriters.com in PA Viet nam",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "embedded-asset-block",
+              "data": {
+                "target": {
+                  "sys": {
+                    "id": "3Sd29WZPmYBrGYF9oAbtsR",
+                    "type": "Link",
+                    "linkType": "Asset"
+                  }
+                }
+              },
+              "content": []
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "metadata": {
+        "tags": [
+          {
+            "sys": {
+              "type": "Link",
+              "linkType": "Tag",
+              "id": "draw"
+            }
+          }
+        ],
+        "concepts": []
+      },
+      "sys": {
+        "space": {
+          "sys": {
+            "type": "Link",
+            "linkType": "Space",
+            "id": "rsxdzhv8mlja"
+          }
+        },
+        "id": "3khdadnd6KSU2W3FoKcpAQ",
+        "type": "Entry",
+        "createdAt": "2026-11-03T02:00:36.318Z",
+        "updatedAt": "2026-11-05T07:54:53.599Z",
+        "environment": {
+          "sys": {
+            "id": "master",
+            "type": "Link",
+            "linkType": "Environment"
+          }
+        },
+        "publishedVersion": 31,
+        "revision": 4,
+        "contentType": {
+          "sys": {
+            "type": "Link",
+            "linkType": "ContentType",
+            "id": "freeWriting"
+          }
+        },
+        "locale": "en-US"
+      },
+      "fields": {
+        "title": "I start to draw",
+        "content": {
+          "nodeType": "document",
+          "data": {},
+          "content": [
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Yesterday I went to bookstore with my kid.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "I bought a drawing paper, and today I start to draw. Below is my first picture:",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "embedded-asset-block",
+              "data": {
+                "target": {
+                  "sys": {
+                    "id": "6mdu2WOAJBSkLwLLLQW3l8",
+                    "type": "Link",
+                    "linkType": "Asset"
+                  }
+                }
+              },
+              "content": []
+            },
+            {
+              "nodeType": "embedded-asset-block",
+              "data": {
+                "target": {
+                  "sys": {
+                    "id": "5oVjO2tvw8dcatYXHtVO4C",
+                    "type": "Link",
+                    "linkType": "Asset"
+                  }
+                }
+              },
+              "content": []
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "His face looks weird, right?\nYah, cause the originial image show the fear in his face.",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "I also want to create a new youtube channel, let see...",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "includes": {
+    "Asset": [
+      {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "rsxdzhv8mlja"
+            }
+          },
+          "id": "3Sd29WZPmYBrGYF9oAbtsR",
+          "type": "Asset",
+          "createdAt": "2026-11-04T07:37:53.980Z",
+          "updatedAt": "2026-11-04T07:37:53.980Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 4,
+          "revision": 1,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "domain",
+          "description": "",
+          "file": {
+            "url": "//images.ctfassets.net/rsxdzhv8mlja/3Sd29WZPmYBrGYF9oAbtsR/7142ef4fc7b293b415b52af3ac30359a/Screenshot_2026-11-04_143638.png",
+            "details": {
+              "size": 23611,
+              "image": {
+                "width": 509,
+                "height": 696
+              }
+            },
+            "fileName": "Screenshot 2026-11-04 143638.png",
+            "contentType": "image/png"
+          }
+        }
+      },
+      {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "rsxdzhv8mlja"
+            }
+          },
+          "id": "5oVjO2tvw8dcatYXHtVO4C",
+          "type": "Asset",
+          "createdAt": "2026-11-03T02:04:55.559Z",
+          "updatedAt": "2026-11-03T02:04:55.559Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 4,
+          "revision": 1,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "Picture",
+          "description": "",
+          "file": {
+            "url": "//images.ctfassets.net/rsxdzhv8mlja/5oVjO2tvw8dcatYXHtVO4C/e38ef153c165138ce98c9cb73ea195e8/0d1a74ec5e2cde72873d1.jpg",
+            "details": {
+              "size": 159419,
+              "image": {
+                "width": 960,
+                "height": 1280
+              }
+            },
+            "fileName": "0d1a74ec5e2cde72873d1.jpg",
+            "contentType": "image/jpeg"
+          }
+        }
+      },
+      {
+        "metadata": {
+          "tags": [],
+          "concepts": []
+        },
+        "sys": {
+          "space": {
+            "sys": {
+              "type": "Link",
+              "linkType": "Space",
+              "id": "rsxdzhv8mlja"
+            }
+          },
+          "id": "6mdu2WOAJBSkLwLLLQW3l8",
+          "type": "Asset",
+          "createdAt": "2026-11-03T02:05:46.848Z",
+          "updatedAt": "2026-11-03T02:05:46.848Z",
+          "environment": {
+            "sys": {
+              "id": "master",
+              "type": "Link",
+              "linkType": "Environment"
+            }
+          },
+          "publishedVersion": 4,
+          "revision": 1,
+          "locale": "en-US"
+        },
+        "fields": {
+          "title": "Pickture 2",
+          "description": "",
+          "file": {
+            "url": "//images.ctfassets.net/rsxdzhv8mlja/6mdu2WOAJBSkLwLLLQW3l8/11f2883cdfa7808adeb26666217efed6/06ed0d1b27dba785feca2.jpg",
+            "details": {
+              "size": 210689,
+              "image": {
+                "width": 960,
+                "height": 1280
+              }
+            },
+            "fileName": "06ed0d1b27dba785feca2.jpg",
+            "contentType": "image/jpeg"
+          }
+        }
+      }
+    ]
+  }
+}

@@ -2,40 +2,12 @@ import React, { useEffect, useState } from "react";
 import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
 import { BLOCKS, MARKS } from "@contentful/rich-text-types";
 
-let runtimeConfigPromise;
 let articlesPromise;
 
-function contentfulUrl(config, path, params = {}) {
-  const base = `https://cdn.contentful.com/spaces/${config.space}/environments/${config.environment}`;
-  const searchParams = new URLSearchParams({
-    access_token: config.token,
-    ...params,
-  });
-  return `${base}/${path}?${searchParams}`;
-}
-
-async function loadRuntimeConfig() {
-  if (!runtimeConfigPromise) {
-    runtimeConfigPromise = fetch("/runtime-config.json", { cache: "no-store" }).then((response) => {
-      if (!response.ok) throw new Error(`Runtime configuration returned ${response.status}`);
-      return response.json();
-    }).catch((error) => {
-      runtimeConfigPromise = undefined;
-      throw error;
-    });
-  }
-
-  return runtimeConfigPromise;
-}
-
-async function loadArticles(contentful) {
+async function loadArticles() {
   if (!articlesPromise) {
-    articlesPromise = fetch(contentfulUrl(contentful, "entries", {
-      content_type: "freeWriting",
-      include: "2",
-      order: "-sys.createdAt",
-    })).then((response) => {
-      if (!response.ok) throw new Error(`Contentful returned ${response.status}`);
+    articlesPromise = fetch("/articles.json", { cache: "no-store" }).then((response) => {
+      if (!response.ok) throw new Error(`Article data returned ${response.status}`);
       return response.json();
     }).catch((error) => {
       articlesPromise = undefined;
@@ -163,6 +135,52 @@ function ContentfulRichText({ document, assets }) {
   return documentToReactComponents(document, options);
 }
 
+function AdminPage() {
+  const [status, setStatus] = useState("Ready to sync");
+  const [syncing, setSyncing] = useState(false);
+
+  async function syncContent(event) {
+    event.preventDefault();
+    setSyncing(true);
+    setStatus("Fetching Contentful entries...");
+
+    try {
+      const response = await fetch("/api/sync", {
+        method: "POST",
+        headers: { Accept: "application/json" },
+      });
+      const result = await response.json().catch(() => ({}));
+
+      if (!response.ok) {
+        throw new Error(result.error || `Sync returned ${response.status}`);
+      }
+
+      setStatus(`Synced ${result.entries} entries. GitHub commit: ${result.commit || "created"}.`);
+    } catch (syncError) {
+      setStatus(syncError.message);
+    } finally {
+      setSyncing(false);
+    }
+  }
+
+  return (
+    <section className="admin-page">
+      <p className="sidebar-label">Content administration</p>
+      <h1>Sync content</h1>
+      <p className="admin-intro">
+        Cloudflare reads Contentful and GitHub credentials from encrypted Worker secrets.
+        No API token is sent to or stored in the browser.
+      </p>
+      <form onSubmit={syncContent}>
+        <button className="admin-button" type="submit" disabled={syncing}>
+          {syncing ? "Syncing..." : "Fetch & push to GitHub"}
+        </button>
+      </form>
+      <p className="admin-status" aria-live="polite">{status}</p>
+    </section>
+  );
+}
+
 function App() {
   const [entries, setEntries] = useState([]);
   const [assets, setAssets] = useState({});
@@ -172,17 +190,23 @@ function App() {
     const match = window.location.hash.match(/^#article\/(.+)$/);
     return match ? match[1] : null;
   });
-  const [showAbout, setShowAbout] = useState(() => window.location.hash === "#about");
+  const [showAbout, setShowAbout] = useState(() => window.location.pathname === "/about");
+  const [showAdmin, setShowAdmin] = useState(() => window.location.pathname === "/admin");
 
   useEffect(() => {
-    function updateSelectedArticle() {
+    function updateRoute() {
       const match = window.location.hash.match(/^#article\/(.+)$/);
       setSelectedArticleId(match ? match[1] : null);
-      setShowAbout(window.location.hash === "#about");
+      setShowAbout(window.location.pathname === "/about");
+      setShowAdmin(window.location.pathname === "/admin");
     }
 
-    window.addEventListener("hashchange", updateSelectedArticle);
-    return () => window.removeEventListener("hashchange", updateSelectedArticle);
+    window.addEventListener("popstate", updateRoute);
+    window.addEventListener("hashchange", updateRoute);
+    return () => {
+      window.removeEventListener("popstate", updateRoute);
+      window.removeEventListener("hashchange", updateRoute);
+    };
   }, []);
 
   useEffect(() => {
@@ -190,8 +214,7 @@ function App() {
 
     async function loadEntries() {
       try {
-        const contentful = await loadRuntimeConfig();
-        const data = await loadArticles(contentful);
+        const data = await loadArticles();
         const loadedAssets = {};
         for (const asset of data.includes?.Asset ?? []) {
             const fileUrl = asset.fields.file.url.startsWith("//")
@@ -208,7 +231,7 @@ function App() {
           setAssets(loadedAssets);
         }
       } catch (requestError) {
-        if (active) setError("The article could not be loaded from Contentful.");
+        if (active) setError("The article data could not be loaded.");
         console.error(requestError);
       } finally {
         if (active) setLoading(false);
@@ -224,20 +247,23 @@ function App() {
   return (
     <div className="shell">
       <header className="site-header">
-        <a className="brand" href="#articles" aria-label="The Free Writers home">
+        <a className="brand" href="/" aria-label="The Free Writers home">
           <span className="brand-mark">FW</span>
           <span>the free writers</span>
         </a>
         <nav className="main-nav" aria-label="Main navigation">
-          <a className={!showAbout ? "active" : ""} href="#articles">Articles</a>
-          <a className={showAbout ? "active" : ""} href="#about">About</a>
+          <a className={!showAbout && !showAdmin ? "active" : ""} href="/">Articles</a>
+          <a className={showAbout ? "active" : ""} href="/about">About</a>
+          <a className={showAdmin ? "active" : ""} href="/admin">Admin</a>
         </nav>
       </header>
 
       <main>
         <section className="content-grid" id="articles">
           <div>
-            {showAbout ? (
+            {showAdmin ? (
+              <AdminPage />
+            ) : showAbout ? (
               <section className="about-page">
                 <p className="sidebar-label">About me</p>
                 <h1>Pham Huu Tuan</h1>
@@ -356,15 +382,7 @@ function App() {
               <p>
                 Frontend / Software Engineer based in Ho Chi Minh City, Vietnam.
               </p>
-              <a className="text-link" href="#about">More about me <span>↗</span></a>
-            </section>
-
-            <section className="now-card">
-              <p className="sidebar-label"><span className="status-dot"></span> Ryokan</p>
-              <p>
-                The thief left it behind: <br />
-                the moon at my window.
-              </p>
+              <a className="text-link" href="/about">More about me <span>↗</span></a>
             </section>
           </aside>
         </section>
