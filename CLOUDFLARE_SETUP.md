@@ -31,11 +31,26 @@ Add an Access application with one policy for your email address. Use email OTP 
 
 Cloudflare Access can protect `/admin` and `/api/sync` even though the browser application is static.
 
-## Sync flow
+# Admin sync
+
+The Admin page is browser-only.
+
+It fetches articles from Contentful, creates `public/articles.json`, and pushes the file to GitHub using a fine-grained GitHub PAT.
+
+No Cloudflare environment variables or Pages Functions are required for sync.
+
+For each sync:
 
 1. Open `/admin`.
-2. Cloudflare Access verifies the user.
-3. The button sends `POST /api/sync`.
-4. Pages Function reads Cloudflare secrets.
-5. The function fetches Contentful and commits `public/articles.json` to GitHub.
-6. GitHub triggers a Cloudflare Pages deployment.
+2. Enter the Contentful Delivery API token.
+3. Enter the GitHub fine-grained personal access token.
+4. Confirm the owner, repository, and branch.
+5. Click **Fetch & push to GitHub**.
+
+Both tokens exist only in React page memory. They are cleared after refresh or sync and are not written to localStorage.
+
+GitHub token permissions:
+
+- Repository: `delightincode/blog`
+- Permission: Contents Read and write
+- Recommended: short expiration

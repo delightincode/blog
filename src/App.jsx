@@ -138,27 +138,106 @@ function ContentfulRichText({ document, assets }) {
 function AdminPage() {
   const [status, setStatus] = useState("Ready to sync");
   const [syncing, setSyncing] = useState(false);
+  const [credentials, setCredentials] = useState({
+    contentfulSpace: "rsxdzhv8mlja",
+    contentfulEnvironment: "master",
+    contentfulToken: "",
+    githubOwner: "delightincode",
+    githubRepo: "blog",
+    githubBranch: "v2",
+    githubToken: "",
+  });
+
+  function updateCredential(event) {
+    setCredentials((current) => ({
+      ...current,
+      [event.target.name]: event.target.value,
+    }));
+  }
 
   async function syncContent(event) {
     event.preventDefault();
     setSyncing(true);
-    setStatus("Fetching Contentful entries...");
+    setStatus("Fetching entries from Contentful...");
 
     try {
-      const response = await fetch("/api/sync", {
-        method: "POST",
-        headers: { Accept: "application/json" },
-      });
-      const result = await response.json().catch(() => ({}));
+      const {
+        contentfulSpace,
+        contentfulEnvironment,
+        contentfulToken,
+        githubOwner,
+        githubRepo,
+        githubBranch,
+        githubToken,
+      } = credentials;
 
-      if (!response.ok) {
-        throw new Error(result.error || `Sync returned ${response.status}`);
+      if (!contentfulSpace || !contentfulEnvironment || !contentfulToken ||
+          !githubOwner || !githubRepo || !githubBranch || !githubToken) {
+        throw new Error("Complete all fields and provide both API tokens.");
       }
 
-      setStatus(`Synced ${result.entries} entries. GitHub commit: ${result.commit || "created"}.`);
+      const params = new URLSearchParams({
+        access_token: contentfulToken,
+        content_type: "freeWriting",
+        include: "2",
+        order: "-sys.createdAt",
+      });
+      const contentfulResponse = await fetch(
+        `https://cdn.contentful.com/spaces/${encodeURIComponent(contentfulSpace)}/environments/${encodeURIComponent(contentfulEnvironment)}/entries?${params}`,
+      );
+      if (!contentfulResponse.ok) {
+        throw new Error(`Contentful returned ${contentfulResponse.status}`);
+      }
+
+      const articleData = await contentfulResponse.json();
+      setStatus("Publishing public/articles.json to GitHub...");
+
+      const githubApi = `https://api.github.com/repos/${encodeURIComponent(githubOwner)}/${encodeURIComponent(githubRepo)}/contents/public/articles.json`;
+      const githubHeaders = {
+        Authorization: `Bearer ${githubToken}`,
+        Accept: "application/vnd.github+json",
+        "Content-Type": "application/json",
+        "X-GitHub-Api-Version": "2022-11-28",
+      };
+
+      const existingResponse = await fetch(`${githubApi}?ref=${encodeURIComponent(githubBranch)}`, {
+        headers: githubHeaders,
+      });
+      if (!existingResponse.ok && existingResponse.status !== 404) {
+        throw new Error(`GitHub file lookup returned ${existingResponse.status}`);
+      }
+
+      const existingFile = existingResponse.ok ? await existingResponse.json() : null;
+      const bytes = new TextEncoder().encode(`${JSON.stringify(articleData, null, 2)}\n`);
+      let binary = "";
+      bytes.forEach((byte) => { binary += String.fromCharCode(byte); });
+
+      const commitResponse = await fetch(githubApi, {
+        method: "PUT",
+        headers: githubHeaders,
+        body: JSON.stringify({
+          message: `Sync Contentful articles (${new Date().toISOString().slice(0, 10)})`,
+          content: btoa(binary),
+          branch: githubBranch,
+          ...(existingFile?.sha ? { sha: existingFile.sha } : {}),
+        }),
+      });
+
+      if (!commitResponse.ok) {
+        const detail = await commitResponse.json().catch(() => ({}));
+        throw new Error(detail.message || `GitHub commit returned ${commitResponse.status}`);
+      }
+
+      const commit = await commitResponse.json();
+      setStatus(`Synced ${articleData.items?.length ?? 0} entries. GitHub commit: ${commit.commit?.sha?.slice(0, 7) || "created"}.`);
     } catch (syncError) {
       setStatus(syncError.message);
     } finally {
+      setCredentials((current) => ({
+        ...current,
+        contentfulToken: "",
+        githubToken: "",
+      }));
       setSyncing(false);
     }
   }
@@ -168,13 +247,23 @@ function AdminPage() {
       <p className="sidebar-label">Content administration</p>
       <h1>Sync content</h1>
       <p className="admin-intro">
-        Cloudflare reads Contentful and GitHub credentials from encrypted Worker secrets.
-        No API token is sent to or stored in the browser.
+        Enter both tokens to run one sync. Tokens stay only in page memory and are cleared after refresh or sync.
       </p>
-      <form onSubmit={syncContent}>
-        <button className="admin-button" type="submit" disabled={syncing}>
-          {syncing ? "Syncing..." : "Fetch & push to GitHub"}
-        </button>
+      <form className="admin-form" onSubmit={syncContent}>
+        <fieldset>
+          <legend>Contentful</legend>
+          <label>Space ID<input name="contentfulSpace" value={credentials.contentfulSpace} onChange={updateCredential} required /></label>
+          <label>Environment<input name="contentfulEnvironment" value={credentials.contentfulEnvironment} onChange={updateCredential} required /></label>
+          <label>Delivery API token<input type="password" name="contentfulToken" value={credentials.contentfulToken} onChange={updateCredential} autoComplete="off" required /></label>
+        </fieldset>
+        <fieldset>
+          <legend>GitHub</legend>
+          <label>Owner<input name="githubOwner" value={credentials.githubOwner} onChange={updateCredential} required /></label>
+          <label>Repository<input name="githubRepo" value={credentials.githubRepo} onChange={updateCredential} required /></label>
+          <label>Branch<input name="githubBranch" value={credentials.githubBranch} onChange={updateCredential} required /></label>
+          <label>Personal access token<input type="password" name="githubToken" value={credentials.githubToken} onChange={updateCredential} autoComplete="off" required /></label>
+        </fieldset>
+        <button className="admin-button" type="submit" disabled={syncing}>{syncing ? "Syncing..." : "Fetch & push to GitHub"}</button>
       </form>
       <p className="admin-status" aria-live="polite">{status}</p>
     </section>
