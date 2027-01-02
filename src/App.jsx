@@ -339,7 +339,6 @@ function App() {
         <nav className="main-nav" aria-label="Main navigation">
           <a className={!showAbout && !showAdmin ? "active" : ""} href="#articles">Articles</a>
           <a className={showAbout ? "active" : ""} href="#about">About</a>
-          <a className={showAdmin ? "active" : ""} href="#admin">Admin</a>
         </nav>
       </header>
 
@@ -464,7 +463,7 @@ function App() {
                 <span className="portrait-head"></span>
                 <span className="portrait-body"></span>
               </div>
-              <h2>Hello, I’m Tuan Pham.</h2>
+              <h2>Hello, I’m human, not AI.</h2>
               <p>
                 Frontend / Software Engineer based in Ho Chi Minh City, Vietnam.
               </p>
