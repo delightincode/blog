@@ -468,12 +468,19 @@ function App() {
               </p>
               <a className="text-link" href="#about">More about me <span>↗</span></a>
             </section>
+            <section className="now-card">
+              <p className="sidebar-label"><span className="status-dot"></span> Ryokan</p>
+              <p>
+                The thief left it behind: <br />
+                the moon at my window.
+              </p>
+            </section>
           </aside>
         </section>
       </main>
 
       <footer>
-        <span>© 2026 The Free Writers</span>
+        <span>© since 2026 The Free Writers</span>
         <div>
           <a href="https://github.com/delightincode" target="_blank">GitHub</a>
           <a href="https://www.linkedin.com/in/tuan-pham-5526b9243/" target="_blank">LinkedIn</a>
