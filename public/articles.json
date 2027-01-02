@@ -22,7 +22,7 @@
         "id": "4UEwilVpnUt55qbAYxazI5",
         "type": "Entry",
         "createdAt": "2027-01-01T08:51:35.075Z",
-        "updatedAt": "2027-01-01T08:51:35.075Z",
+        "updatedAt": "2027-01-01T16:33:00.165Z",
         "environment": {
           "sys": {
             "id": "master",
@@ -30,8 +30,8 @@
             "linkType": "Environment"
           }
         },
-        "publishedVersion": 26,
-        "revision": 1,
+        "publishedVersion": 31,
+        "revision": 2,
         "contentType": {
           "sys": {
             "type": "Link",
@@ -212,6 +212,30 @@
                       ]
                     }
                   ]
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "",
+                  "marks": [],
+                  "data": {}
+                }
+              ]
+            },
+            {
+              "nodeType": "paragraph",
+              "data": {},
+              "content": [
+                {
+                  "nodeType": "text",
+                  "value": "Cập nhật lúc 23:32",
+                  "marks": [],
+                  "data": {}
                 }
               ]
             },
