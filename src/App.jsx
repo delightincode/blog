@@ -376,7 +376,6 @@ function App() {
                     GitHub <span>↗</span>
                   </a>
                 </div>
-                <a className="text-link" href="#about">More about me <span>↗</span></a>
               </section>
             ) : (
             <>
